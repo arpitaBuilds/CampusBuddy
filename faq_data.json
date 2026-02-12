@@ -1,0 +1,106 @@
+{
+  "admission": {
+    "keywords": ["admission", "apply", "eligibility", "documents", "cutoff"],
+    "answer": "Admissions start in June. Required documents include marksheets, ID proof, photographs and admission form."
+  },
+
+  "exam": {
+    "keywords": ["exam", "timetable", "schedule", "semester", "internal"],
+    "answer": "Semester exams are conducted in November and April. Internal exams are held before final exams."
+  },
+
+  "fees": {
+    "keywords": ["fees", "payment", "tuition", "refund", "installment"],
+    "answer": "Fees can be paid online through the student portal. Installment and refund policies are decided by the college."
+  },
+
+  "hostel": {
+    "keywords": ["hostel", "room", "accommodation", "mess"],
+    "answer": "Hostel facilities are available for students after admission with mess facilities."
+  },
+
+  "scholarship": {
+    "keywords": ["scholarship", "financial aid", "government"],
+    "answer": "Government and private scholarships are available for eligible students. Apply through the scholarship portal."
+  },
+
+  "attendance": {
+    "keywords": ["attendance", "percentage", "shortage"],
+    "answer": "Minimum 75% attendance is mandatory to appear for semester examinations."
+  },
+
+  "library": {
+    "keywords": ["library", "books", "issue", "return", "fine"],
+    "answer": "Library is open from 9 AM to 6 PM. Books can be issued for 14 days. Late return attracts fine."
+  },
+
+  "placement": {
+    "keywords": ["placement", "company", "internship", "job"],
+    "answer": "The placement cell provides internship and job opportunities with reputed companies."
+  },
+
+  "results": {
+    "keywords": ["result", "marks", "cgpa", "sgpa"],
+    "answer": "Results are published on the official college portal after evaluation."
+  },
+
+  "id_card": {
+    "keywords": ["id card", "identity", "lost id"],
+    "answer": "Student ID cards are issued after admission. Duplicate ID cards can be requested if lost."
+  },
+
+  "bonafide": {
+    "keywords": ["bonafide", "certificate", "letter"],
+    "answer": "Bonafide certificates can be obtained from the college office on request."
+  },
+
+  "transport": {
+    "keywords": ["bus", "transport", "travel"],
+    "answer": "College bus and transport facilities are available on selected routes."
+  },
+
+  "canteen": {
+    "keywords": ["canteen", "food", "snacks", "mess"],
+    "answer": "The college canteen provides hygienic and affordable food for students and staff."
+  },
+
+  "events": {
+    "keywords": ["event", "fest", "cultural", "technical"],
+    "answer": "The college organizes cultural and technical events every academic year."
+  },
+
+  "sports": {
+    "keywords": ["sports", "games", "ground", "gym"],
+    "answer": "Sports facilities are available for indoor and outdoor games including gym facilities."
+  },
+
+  "medical": {
+    "keywords": ["medical", "health", "first aid"],
+    "answer": "Basic medical and first-aid facilities are available on campus."
+  },
+
+  "wifi": {
+    "keywords": ["wifi", "internet", "network"],
+    "answer": "Wi-Fi facility is available across the campus for academic use."
+  },
+
+  "hostel_rules": {
+    "keywords": ["hostel rules", "timing", "curfew"],
+    "answer": "Hostel students must follow discipline rules and adhere to hostel timings."
+  },
+
+  "exam_form": {
+    "keywords": ["exam form", "registration"],
+    "answer": "Exam forms must be filled online before the examination dates."
+  },
+
+  "faculty": {
+    "keywords": ["faculty", "teachers", "staff"],
+    "answer": "The college has experienced and qualified faculty members."
+  },
+
+  "holidays": {
+    "keywords": ["holiday", "vacation", "leave"],
+    "answer": "The holiday list is published at the beginning of every academic year."
+  }
+}
